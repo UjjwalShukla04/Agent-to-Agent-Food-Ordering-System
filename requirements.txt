@@ -1,0 +1,8 @@
+pydantic
+rich
+openai
+python-dotenv
+streamlit
+fastapi
+uvicorn
+python-multipart

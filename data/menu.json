@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "name": "Margherita Pizza",
+        "price": 12.99,
+        "description": "Classic cheese and tomato sauce",
+        "category": "Pizza",
+        "available": true
+    },
+    {
+        "id": "2",
+        "name": "Pepperoni Pizza",
+        "price": 14.99,
+        "description": "Pepperoni with mozzarella",
+        "category": "Pizza",
+        "available": true
+    },
+    {
+        "id": "3",
+        "name": "Caesar Salad",
+        "price": 8.50,
+        "description": "Fresh romaine lettuce with caesar dressing",
+        "category": "Veg",
+        "available": true
+    },
+    {
+        "id": "4",
+        "name": "Coke",
+        "price": 2.50,
+        "description": "Chilled can of Coke",
+        "category": "Drinks",
+        "available": true
+    },
+    {
+        "id": "5",
+        "name": "Tiramisu",
+        "price": 6.00,
+        "description": "Italian coffee-flavoured dessert",
+        "category": "Dessert",
+        "available": false
+    }
+]
